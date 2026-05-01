@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f7f7f7;
+  }
+  
+  h1, h2 {
+    text-align: center;
+  }
+  
+  .products, .cart {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+  }
+  
+  .product, .cart-item {
+    background: white; 
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+  }
+  
+  button {
+    padding: 5px 10px;
+    margin: 5px;
+    cursor: pointer;
+  }
+  
+  /* Responsiveness for tab and mobile */
+  @media (max-width: 768px) {
+    .products, .cart {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .products, .cart {
+      grid-template-columns: 1fr;
+    }
+  }
